@@ -40,8 +40,11 @@ class AdityaOryza:
 | [**Personal CMS**](https://www.adityaoryza.my.id) | Bilingual Next.js 16 portfolio and CMS on Postgres. AI agents write to it over MCP with scoped API keys, and its [Agent Office](https://www.adityaoryza.my.id/en/office) shows them working live in 3D. |
 | [**odoo-mirror**](https://github.com/adityaoryza/odoo-mirror) | Odoo 19 DevSecOps tools: stream a production database over SSH and restore it as a neutralised staging copy. |
 | [**git-shuttle**](https://github.com/adityaoryza/git-shuttle) | Branch, commit, merge and release with a preview before every step: a bash CLI plus a local web UI. |
-| [**Job-Auto Studio**](https://github.com/adityaoryza/job-auto) | Human-in-the-loop job search workbench: searches 8 job boards, scores and dedupes roles, and stops at Submit. |
+| [**Job-Auto Studio**](https://www.adityaoryza.my.id/en/projects/job-auto-studio) | Human-in-the-loop job search workbench: searches 8 job boards, scores and dedupes roles, and stops at Submit. |
 | [**Kuli Oyen**](https://adityaoryza.github.io/kulioyen/) | A 3D YouTube Shorts series on how things get built, where every frame is drawn by code. |
+| [**Kuli Terkuat**](https://www.adityaoryza.my.id/en/projects/kuli-terkuat) | A Roblox game about building a village and then a city with Bang Oyen and his crew, one real building stage at a time. |
+| [**Oyen Chat**](https://chat.adityaoryza.my.id) | AI chatbot for business websites: it answers from the business's own information and hands over to a person when needed. |
+| [**Oryzapool**](https://pool.adityaoryza.my.id) | Free bracket maker for 8-ball and 9-ball tournaments, with live scores for everyone in the room. |
 | [**Network Optimizer**](https://github.com/adityaoryza/network-optimizer) | Python CLI that tunes Windows networking and benchmarks latency before and after. |
 
 <sub>More on the <a href="https://www.adityaoryza.my.id/en/projects">projects page</a>.</sub>
